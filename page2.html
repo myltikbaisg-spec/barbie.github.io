@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbie Bootstrap Page</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #ffe6f2;
+            color: #8a2d5e;
+            font-family: Arial, sans-serif;
+        }
+        
+        .navbar {
+            background-color: #ff66a3;
+        }
+        
+        .navbar-brand, .navbar-nav .nav-link {
+            color: white !important;
+        }
+        
+        .navbar-brand {
+            font-weight: bold;
+        }
+        
+        .section-title {
+            color: #d63384;
+            margin: 30px 0 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #ff99cc;
+        }
+        
+        .bootstrap-column {
+            background-color: white;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            border: 1px solid #ff99cc;
+            text-align: center;
+            height: 100%;
+        }
+        
+        footer {
+            background-color: #ffb6c1;
+            color: #8a2d5e;
+            padding: 20px 0;
+            margin-top: 40px;
+            text-align: center;
+        }
+        
+        .device-info {
+            background-color: #ffccdd;
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: bold;
+        }
+	.navbar {
+  			background-color: #ffb3cc;
+			text-align: center;
+ 			padding: 10px;
+			margin-bottom: 10px;
+		}
+
+		.navbar a {
+  			text-decoration: none;
+  			color: white;
+ 			padding: 10px 20px;
+  			display: inline-block;
+		}
+
+		.navbar a:hover {
+  			background-color: #ff6699;
+  			border-radius: 5px;
+		}
+
+    </style>
+</head>
+<body>
+    <!-- Task 3: Bootstrap Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyQzYuNDggMiAyIDYuNDggMiAxMnM0LjQ4IDEwIDEwIDEwIDEwLTQuNDggMTAtMTBTMTcuNTIgMiAxMiAyem0wIDE4Yy00LjQxIDAtOC0zLjU5LTgtOHMzLjU5LTggOC04IDggMy41OSA4IDgtMy41OSA4LTggOHptMi04YzAgMS4xLS45IDItMiAycy0yLS45LTItMiAuOS0yIDItMiAyIC45IDIgMnoiLz48L3N2Zz4=" 
+                     alt="Barbie Logo" width="30" height="30" class="d-inline-block align-text-top me-2">
+                Barbie World
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-4">
+        <h1 class="text-center mb-4" style="color: #d63384;">Barbie Bootstrap Page</h1>
+        
+        <!-- Device info display -->
+        <div class="device-info">
+            Resize your browser to see the responsive layout changes!
+        </div>
+        
+        <!-- Task 2: Bootstrap Responsive Columns -->
+        <h2 class="section-title">Bootstrap Responsive Columns</h2>
+        <p class="mb-4">This section demonstrates Bootstrap's 12-column grid system with responsive behavior.</p>
+        
+        <div class="row">
+            <!-- On desktop: each column takes 4 columns (3 equal parts) -->
+            <!-- On tablet: two columns on the first row and one on the second row -->
+            <!-- On mobile: all columns stacked -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="bootstrap-column">
+                    <h3>Barbie</h3>
+                    <p>Fashion icon and dreamer who believes anything is possible. She's always ready for a new adventure with her best friends.</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="bootstrap-column">
+                    <h3>Ken</h3>
+                    <p>Barbie's longtime friend who enjoys beach days, fashion, and supporting Barbie in all her endeavors.</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-12 col-lg-4">
+                <div class="bootstrap-column">
+                    <h3>Midge</h3>
+                    <p>Barbie's best friend who is down-to-earth, creative, and always there when you need a helping hand.</p>
+                </div>
+            </div>
+        </div>
+        
+        <h2 class="section-title mt-5">How It Works</h2>
+        <div class="row">
+            <div class="col-12 col-md-4">
+                <div class="bootstrap-column">
+                    <h4>Desktop Layout</h4>
+                    <p>On large screens (≥992px), all three columns appear side by side, each taking 4 out of 12 columns.</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="bootstrap-column">
+                    <h4>Tablet Layout</h4>
+                    <p>On medium screens (≥768px), the first two columns appear side by side, and the third column appears below.</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="bootstrap-column">
+                    <h4>Mobile Layout</h4>
+                    <p>On small screens (&lt;768px), all three columns stack vertically, each taking the full width.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+	<div class="navbar">
+  		<a href= #page2 >Page 2</a>
+ 		<a href= index.html>Page 1</a>
+  		<a href=page3.html>Page 3</a>
+	</div>
+
+
+    <footer>
+        <div class="container">
+            <p>Barbie &copy; 2023 - All Rights Reserved</p>
+            <p class="mt-2">This page demonstrates Bootstrap's responsive grid system and navigation components.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

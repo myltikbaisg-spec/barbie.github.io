@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbie Responsive Page</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #ffe6f2;
+            color: #8a2d5e;
+            line-height: 1.5;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+            background-color: #ffb6c1;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 28px;
+            color: #d63384;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 22px;
+            color: #c2185b;
+            margin: 20px 0 10px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #ff99cc;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        .device-indicator {
+            background-color: #ff66a3;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        /* Task 0: Responsive Typography */
+        /* Mobile (default) */
+        h1 { font-size: 28px; }
+        h2 { font-size: 22px; }
+        p { font-size: 16px; }
+
+        /* Tablet */
+        @media (min-width: 768px) {
+            h1 { font-size: 32px; }
+            h2 { font-size: 26px; }
+            p { font-size: 18px; }
+        }
+
+        /* Desktop */
+        @media (min-width: 1024px) {
+            h1 { font-size: 36px; }
+            h2 { font-size: 28px; }
+            p { font-size: 20px; }
+        }
+
+        /* Task 1: Responsive Layout */
+        .boxes-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .box {
+            background-color: white;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            border: 1px solid #ff99cc;
+        }
+
+        /* Mobile layout (default): stacked vertically */
+        .box {
+            flex: 1 1 100%;
+        }
+
+        /* Tablet layout: 2 boxes per row */
+        @media (min-width: 768px) {
+            .box {
+                flex: 1 1 calc(50% - 8px);
+            }
+        }
+
+        /* Desktop layout: 3 boxes per row */
+        @media (min-width: 1024px) {
+            .box {
+                flex: 1 1 calc(33.33% - 10px);
+            }
+        }
+
+        /* Device indicator text */
+        .device-indicator::before {
+            content: "📱 Mobile View";
+        }
+
+        @media (min-width: 768px) {
+            .device-indicator::before {
+                content: "📟 Tablet View";
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .device-indicator::before {
+                content: "💻 Desktop View";
+            }
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 15px;
+            background-color: #ffb6c1;
+            border-radius: 8px;
+            color: #8a2d5e;
+        }
+
+	.navbar {
+  			background-color: #ffb3cc;
+			text-align: center;
+ 			padding: 10px;
+			margin-bottom: 10px;
+		}
+
+		.navbar a {
+  			text-decoration: none;
+  			color: white;
+ 			padding: 10px 20px;
+  			display: inline-block;
+		}
+
+		.navbar a:hover {
+  			background-color: #ff6699;
+  			border-radius: 5px;
+		}
+
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Barbie World</h1>
+            <p>A simple responsive webpage</p>
+        </header>
+
+        <div class="device-indicator"></div>
+
+        <section>
+            <h2>About Barbie</h2>
+            <p>Barbie is a fashion doll created by Mattel. Since her introduction in 1959, she has become a cultural icon and inspired generations of children.</p>
+            <p>Barbie has had many careers over the years, showing girls they can be anything they want to be.</p>
+        </section>
+
+        <section>
+            <h2>Barbie's Friends</h2>
+            <div class="boxes-container">
+                <div class="box">
+                    <h3>Barbie</h3>
+                    <p>The main character who loves fashion and adventure.</p>
+                </div>
+                <div class="box">
+                    <h3>Ken</h3>
+                    <p>Barbie's longtime friend who enjoys fashion and fun.</p>
+                </div>
+                <div class="box">
+                    <h3>Midge</h3>
+                    <p>Barbie's best friend who is creative and supportive.</p>
+                </div>
+            </div>
+        </section>
+
+<div class="navbar">
+  		<a href= #index.html >Page 1</a>
+ 		<a href= page2.html>Page 2</a>
+  		<a href= page3.html>Page 3</a>
+	</div>
+
+
+        <footer>
+            <p>Barbie &copy; 2023 - All Rights Reserved</p>
+        </footer>
+    </div>
+</body>
+</html>
